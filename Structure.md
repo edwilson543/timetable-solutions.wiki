@@ -1,5 +1,5 @@
-<h2>Project structure</h2>
 The project is split into the following components:
+
 <h4>Data</h4>
 - This is a django app defining ALL models used throughout the project as well as all fixtures and migrations
 - Each model is defined in its own module and then imported into models/__init__.py
