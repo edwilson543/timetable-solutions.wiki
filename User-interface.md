@@ -1,5 +1,3 @@
-<h2>User interface and usage overview</h2>
-
 <h4>User authentication</h4>
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/readme_screenshots/login.png" alt="Screenshot of the login page">
 <ul>
