@@ -15,6 +15,7 @@ The project is split into the following components:
 <li>- Contain django apps relating to different parts of the user interface</li>
 <li>- Each app contains a mixture of views, forms, templates, css and other static files</li>
 <li>- Also includes a REST API that could be used to e.g. configure different solver structures</li>
+</ul>
 <h4>Tests</h4>
 <ul>
 <li>- These all live in tests/ rather than being located within each app</li>
