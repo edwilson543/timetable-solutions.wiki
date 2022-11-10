@@ -14,6 +14,38 @@
     <li>Viewing and downloading the timetables</li>
 </ul>
 
+<h4>Data upload dashboard</h4>
+<p>
+The data upload page includes upload input widgets for user to upload all data related to their school (with each row in the table corresponding to a model in the /data layer of 
+the application).<br>
+</p>
+<img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/data_upload_partial_1.png" alt="Screenshot of partially completed data upload page">
+<ul>
+<li>
+The rows are colour co-ordinated to indicate the status of each upload
+</li>
+<li>
+The widgets rendered in each row depend on the completion status - the users can either upload a new file, or reset their existing upload.
+</li>
+<li>
+Users can always download example files to see what data is required for each upload field
+</li>
+<li>
+Certain uploads depend on other uploads being complete, and so are disabled until then (due
+to foreign key and many-to-many relationships)
+</li>
+</ul>
+<img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/data_upload_partial_2.png" alt="Screenshot of partially completed data upload page">
+<ul>
+<li>
+When a file is successfully uploaded, the user receives a success flash message.
+</li>
+<li>
+We also se that there are now no disable uploads, versus the prior image.
+</li>
+</ul>
+
+
 <h4>Timetable viewing dashboard</h4>
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/selection_dash.png" alt="Screenshot of selection dash">
 <ul>
