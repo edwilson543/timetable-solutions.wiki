@@ -1,11 +1,12 @@
-<h3>
+<h5>About</h5>
+<p>
 This is a work in progress project to provide a timetabling service for schools, 
 implemented using django and deployed at
-<a href="timetable-solutions.com">timetable-solutions.com</a>
-</h3>
+<a href="https://timetable-solutions.com">timetable-solutions.com</a>
+</p>
 
 <h5>
-Core functionality:
+Core functionality
 </h5>
 <ol>
     <li>Create an account and register a school with the site</li>
@@ -16,7 +17,7 @@ Core functionality:
     <li>View and download the pupil and teacher timetables (eventually email these out too)</li>
 </ol>
 
-<h5>Tech stack:</h5>
+<h5>Tech stack</h5>
 <ul>
     <li>Django for the web application backend logic</li>
     <li>PuLP for linear programming (a third-party python package) with COIN API configured as the solver,
