@@ -13,7 +13,7 @@ Running all tests only takes ~ 1 minute (which includes the build stage, on my l
 <h4>Continuous deployment</h4>
 <p>
 This project is deployed <a href="https://timetable-solutions.com">here</a>, thanks to Digital Ocean.
-Any push to main (only possible via a successful merge request) will run the full test suite, and then if successful, deploy automatically.<br>
+Any push to main (only possible via a successful merge request) will run the full test suite and then, if successful, deploy automatically.<br>
 This is orchestrated using a GitHub workflow, which can be seen at:
 <a href= "https://github.com/edwilson543/timetable_scheduling/blob/main/.github/workflows/continuous_deployment.yml">
 .github/workflows/continuous_deployment.yml
