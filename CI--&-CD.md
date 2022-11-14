@@ -1,5 +1,6 @@
 <h4>Overview</h4>
 <p>The project includes a continuous integration and deployment pipeline implemented using GitHub actions</p>
+<hr>
 
 <h4>Continuous integration</h4>
 <ul>
@@ -9,6 +10,7 @@
 Running all tests only takes ~ 1 minute (which includes the build stage, on my local machine it only takes 11s on average, with a 98% test coverage), so since my free minutes on GitHub actions are not yet in danger, it's fine using push events as the trigger.
 </li>
 </ul>
+<hr>
 
 <h4>Continuous deployment</h4>
 <p>
@@ -34,5 +36,5 @@ The process is as follows:
 <li>Pulls the docker images from Docker Hub</li>
 <li>Spins up some docker containers from the images</li>
 </ol></li>
-
 </ol>
+<hr>
