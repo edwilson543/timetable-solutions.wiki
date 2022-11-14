@@ -13,6 +13,7 @@
     <li>Specifying requirements / preferences for generating timetable solutions</li>
     <li>Viewing and downloading the timetables</li>
 </ul>
+<p>This will at some point include a user-oriented overview of the site and some helpful instructions...</p>
 
 <h4>Data upload dashboard</h4>
 <p>
@@ -76,7 +77,6 @@ A key offering is to offer a dropdown of when free periods are most useful to ha
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/pupil_timetable.png" alt="Screenshot of a pupil's timetable">
 <ul>Timetables can be downloaded as a csv file
     <li>Subjects are colour coordinated</li>
-    <li></li>
 </ul>
 
 <h4>Teacher navigator</h4>
