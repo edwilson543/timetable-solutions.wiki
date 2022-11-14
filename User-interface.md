@@ -4,6 +4,7 @@
     <li>The application is setup such that users can register an account and login etc.</li>
     <li>Users must associate themselves with a school, which is achieved using an access key</li>
 </ul>
+<hr>
 
 <h4>User dashboard</h4>
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/navigation_dash.png" alt="Screenshot of the user dashboard">
@@ -14,6 +15,7 @@
     <li>Viewing and downloading the timetables</li>
 </ul>
 <p>This will at some point include a user-oriented overview of the site and some helpful instructions...</p>
+<hr>
 
 <h4>Data upload dashboard</h4>
 <p>
@@ -45,6 +47,7 @@ When a file is successfully uploaded, the user receives a success flash message.
 We also se that there are now no disable uploads, versus the prior image.
 </li>
 </ul>
+<hr>
 
 <h4>Timetable solutions creation</h4>
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/create_timetables.png" alt="Screenshot of create timetable form">
@@ -53,14 +56,15 @@ We also se that there are now no disable uploads, versus the prior image.
 </li>
 A key offering is to offer a dropdown of when free periods are most useful to have, and in what proportion, rather than just producing any old solution for when the timetables should happen
 </li>
-
 </ul>
+<hr>
 
 <h4>Timetable viewing dashboard</h4>
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/selection_dash.png" alt="Screenshot of selection dash">
 <ul>
     <li>Users can navigate to the solutions found for all pupil / teacher timetables from the 'selection dashboard'</li>
 </ul>
+<hr>
 
 <h4>Pupil navigator</h4>
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/pupil_navigator_collapsed.png" alt="Screenshot of the pupil navigator (collapsed)">
@@ -72,12 +76,14 @@ A key offering is to offer a dropdown of when free periods are most useful to ha
 <ul>
     <li>The list of pupils within each year group can be expanded out</li>
 </ul>
+<hr>
 
 <h4>Pupil timetable view</h4>
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/pupil_timetable.png" alt="Screenshot of a pupil's timetable">
 <ul>Timetables can be downloaded as a csv file
     <li>Subjects are colour coordinated</li>
 </ul>
+<hr>
 
 <h4>Teacher navigator</h4>
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/teacher_navigator_expanded.png" alt="Screenshot of the teacher navigator">
@@ -85,3 +91,4 @@ A key offering is to offer a dropdown of when free periods are most useful to ha
     <li>Teachers are indexed by their surname</li>
     <li>Teachers within a surname letter can be expanded out</li>
 </ul>
+<hr>
