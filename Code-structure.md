@@ -39,4 +39,5 @@ Cheers to <a href="https://www.jamesbeith.co.uk/blog/how-to-structure-django-pro
 <li>The project is underpinned by an extensive test suite, with 98% test coverage</li>
 <li>These all live in tests/ (rather than being located within each django app, as suggested by <code>python manage.py startapp</code>)</li>
 <li>The test runner used is pytest-django</li>
+</ul>
 <hr>
