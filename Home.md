@@ -4,6 +4,7 @@ This is a work in progress project to provide a timetabling service for schools,
 implemented using django and deployed at
 <a href="https://timetable-solutions.com">timetable-solutions.com</a>
 </p>
+<hr>
 
 <h4>
 Core functionality
@@ -16,6 +17,7 @@ Core functionality
     <li>Set preferences for the timetables that will be generated (e.g. when the best times for free periods are)</li>
     <li>View and download the pupil and teacher timetables (eventually email these out too)</li>
 </ol>
+<hr>
 
 <h4>Tech stack</h4>
 <ul>
@@ -29,5 +31,4 @@ Core functionality
     <li>In production, a PostgreSQL database is used, and for development a SQLite3 database</li>
     <li>In production, gunicorn is used as the application server, and nginx as the web server</li>
 </ul>
-
 <hr>
