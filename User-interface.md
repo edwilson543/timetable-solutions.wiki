@@ -45,6 +45,15 @@ We also se that there are now no disable uploads, versus the prior image.
 </li>
 </ul>
 
+<h4>Timetable solutions creation</h4>
+<img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/create_timetables.png" alt="Screenshot of create timetable form">
+<ul>
+<li>Users are given a straight-forward form to fill in, to specify their requirements for the timetables that will be generated</li>
+</li>
+A key offering is to offer a dropdown of when free periods are most useful to have, and in what proportion, rather than just producing any old solution for when the timetables should happen
+</li>
+
+</ul>
 
 <h4>Timetable viewing dashboard</h4>
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/selection_dash.png" alt="Screenshot of selection dash">
