@@ -67,13 +67,9 @@ A key offering is to offer a dropdown of when free periods are most useful to ha
 <hr>
 
 <h4>Pupil navigator</h4>
-<img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/pupil_navigator_collapsed.png" alt="Screenshot of the pupil navigator (collapsed)">
-<ul>
-    <li>Pupils are indexed by their year group</li>
-</ul>
-
 <img src="https://github.com/edwilson543/timetable_scheduling/blob/main/assets/pupil_navigator_expanded.png" alt="Screenshot of the pupil navigator (expanded)">
 <ul>
+    <li>Pupils are indexed by their year group</li>
     <li>The list of pupils within each year group can be expanded out</li>
 </ul>
 <hr>
