@@ -1,1 +1,0 @@
-See [README.md](https://github.com/edwilson543/timetable_scheduling/)
